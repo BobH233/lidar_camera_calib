@@ -1,0 +1,17 @@
+image_topic: /image_raw
+pointcloud_topic: /rslidar_points
+colored_pointcloud_topic: /rslidar_colored
+camera_frame: camera
+output_frame: ""
+publish_points_in_camera_frame: false
+image_queue_size: 1
+pointcloud_queue_size: 1
+image_buffer_size: 20
+max_pair_time_diff: 0.08
+undistort_alpha: 0.0
+crop_to_valid_roi: false
+min_distance_m: 0.3
+max_distance_m: 120.0
+only_publish_colored_points: true
+default_color_bgr: [80, 80, 80]
+use_first_valid_image_encoding: true

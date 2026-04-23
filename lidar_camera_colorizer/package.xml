@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>lidar_camera_colorizer</name>
+  <version>0.0.1</version>
+  <description>ROS1 package for undistorting camera images and publishing a colorized LiDAR point cloud.</description>
+
+  <maintainer email="user@example.com">bobh</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <depend>roscpp</depend>
+  <depend>rospy</depend>
+  <depend>sensor_msgs</depend>
+  <depend>std_msgs</depend>
+  <depend>cv_bridge</depend>
+  <depend>roslib</depend>
+  <depend>image_transport</depend>
+
+  <build_depend>libyaml-cpp-dev</build_depend>
+  <build_export_depend>libyaml-cpp-dev</build_export_depend>
+  <exec_depend>libyaml-cpp-dev</exec_depend>
+  <exec_depend>python-numpy</exec_depend>
+  <exec_depend>python-opencv</exec_depend>
+
+  <export/>
+</package>

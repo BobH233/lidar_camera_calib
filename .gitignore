@@ -1,0 +1,23 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Local scratch and logs
+logs/
+
+# Raw datasets and large generated artifacts
+cam_calib/
+image_distorted/
+image_undistorted/
+pcds/
+processed_pcd/
+my_new_collected_data/
+pipeline_runs/
+calibration_output_pinhole/
+calibration_output_fisheye/
+lidar_camera_calibration_output/
+
+# Local review state snapshots
+checkerboard_review_state.json
+checkerboard_review_state1.json
+
