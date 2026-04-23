@@ -1,0 +1,13 @@
+<launch>
+  <node pkg="lidar_camera_capture"
+        type="lidar_camera_capture_node"
+        name="lidar_camera_capture_node"
+        output="screen">
+    <param name="pointcloud_topic" value="/rslidar_points" />
+    <param name="image_topic" value="/image_raw" />
+    <param name="save_dir" value="$(env HOME)/lidar_camera_capture_data" />
+    <param name="subscriber_queue_size" value="10" />
+    <param name="buffer_size" value="50" />
+    <param name="max_pair_dt" value="0.2" />
+  </node>
+</launch>

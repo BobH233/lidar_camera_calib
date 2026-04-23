@@ -2,6 +2,14 @@
 
 ## 现有脚本及其作用
 
+- `ros1_lidar_camera_capture_ws/`
+  - 一个 ROS1 catkin workspace，内部包含 `lidar_camera_capture` 采集包。
+  - 用于从 ROS1 在线话题或 rosbag 回放中，手动采集时间上最近的一组：
+    - 点云 `.pcd`
+    - 图像 `.png`
+    - 元数据 `.txt`
+  - 采集出来的数据可以直接作为本 pipeline 的输入目录。
+
 - `calibrate_camera.py`
   - 使用纯棋盘格图片完成相机内参标定。
   - 输出内容：

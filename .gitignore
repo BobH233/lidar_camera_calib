@@ -4,6 +4,9 @@ __pycache__/
 
 # Local scratch and logs
 logs/
+ros1_lidar_camera_capture_ws/build/
+ros1_lidar_camera_capture_ws/devel/
+ros1_lidar_camera_capture_ws/install/
 
 # Raw datasets and large generated artifacts
 cam_calib/
@@ -20,4 +23,3 @@ lidar_camera_calibration_output/
 # Local review state snapshots
 checkerboard_review_state.json
 checkerboard_review_state1.json
-

@@ -8,6 +8,7 @@ LiDAR-camera calibration pipeline and ROS1 colorizer package.
 - `PIPELINE.md`: full workflow documentation in Chinese
 - `environment.yml`: conda environment for the calibration pipeline
 - `lidar_camera_colorizer/`: ROS1 package for online LiDAR point colorization
+- `ros1_lidar_camera_capture_ws/`: ROS1 catkin workspace for capturing image-cloud-metadata pairs from live topics or rosbag playback
 
 ## Typical workflow
 
